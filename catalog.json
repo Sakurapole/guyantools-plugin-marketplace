@@ -15,9 +15,9 @@
       "manifestPath": "guyantools.plugin.json",
       "trustLevel": "sandboxed",
       "repository": "https://github.com/Sakurapole/guyantools-bilibili-media",
-      "ref": "1f1907be192e2858a0e3bcef29d2f70e50f06236",
+      "ref": "8e1a3bf7a0339163ee7621838c71fcbe2567abee",
       "refType": "commit",
-      "resolvedCommit": "1f1907be192e2858a0e3bcef29d2f70e50f06236"
+      "resolvedCommit": "8e1a3bf7a0339163ee7621838c71fcbe2567abee"
     }
   ]
 }
