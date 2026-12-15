@@ -2,12 +2,12 @@
   "schemaVersion": "1.0",
   "marketplaceId": "sakurapole",
   "name": "Sakurapole GuYanTools Marketplace",
-  "generatedAt": "2026-12-10T00:00:00.000Z",
+  "generatedAt": "2026-12-15T00:00:00.000Z",
   "plugins": [
     {
       "id": "guyantools.bilibili-media",
       "name": "Bilibili Media",
-      "version": "0.2.7",
+      "version": "0.2.8",
       "description": "Bilibili URL parsing and media orchestration plugin.",
       "hostVersionRange": ">=1.0.0",
       "permissions": ["network.fetch", "downloads.manage", "jobs.manage", "files.read", "files.write", "tools.ffmpeg", "media.preview", "media.transcode", "media.tag", "system.dialog", "storage.self", "secrets.self", "ui.contribute", "observability.logs"],
@@ -15,9 +15,9 @@
       "manifestPath": "guyantools.plugin.json",
       "trustLevel": "sandboxed",
       "repository": "https://github.com/Sakurapole/guyantools-bilibili-media",
-      "ref": "8e1a3bf7a0339163ee7621838c71fcbe2567abee",
+      "ref": "2339f3200e8a549537df02d3fa5c1964f241008b",
       "refType": "commit",
-      "resolvedCommit": "8e1a3bf7a0339163ee7621838c71fcbe2567abee"
+      "resolvedCommit": "2339f3200e8a549537df02d3fa5c1964f241008b"
     }
   ]
 }

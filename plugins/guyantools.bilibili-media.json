@@ -1,7 +1,7 @@
 {
   "id": "guyantools.bilibili-media",
   "name": "Bilibili Media",
-  "version": "0.2.7",
+  "version": "0.2.8",
   "description": "Bilibili URL parsing and media orchestration plugin.",
   "hostVersionRange": ">=1.0.0",
   "permissions": [
@@ -40,7 +40,7 @@
   "manifestPath": "guyantools.plugin.json",
   "trustLevel": "sandboxed",
   "repository": "https://github.com/Sakurapole/guyantools-bilibili-media",
-  "ref": "8e1a3bf7a0339163ee7621838c71fcbe2567abee",
+  "ref": "2339f3200e8a549537df02d3fa5c1964f241008b",
   "refType": "commit",
-  "resolvedCommit": "8e1a3bf7a0339163ee7621838c71fcbe2567abee"
+  "resolvedCommit": "2339f3200e8a549537df02d3fa5c1964f241008b"
 }
