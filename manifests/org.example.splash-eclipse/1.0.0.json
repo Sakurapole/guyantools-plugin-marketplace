@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.1",
+  "id": "org.example.splash-eclipse",
+  "name": "splash-eclipse",
+  "displayName": "启动动画 · 日冕初明",
+  "version": "1.0.0",
+  "description": "金色日冕绕过月影，光芒从环的边缘升起。",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "hostVersionRange": ">=1.2.0",
+  "trustLevel": "sandboxed",
+  "runtime": "worker",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "entry": {
+    "worker": "dist/worker.js"
+  },
+  "permissions": [
+    "ui.contribute"
+  ],
+  "capabilities": [],
+  "contributes": {
+    "splashAnimations": [
+      {
+        "id": "org.example.splash-eclipse.main",
+        "title": "日冕初明",
+        "description": "金色日冕绕过月影，光芒从环的边缘升起。",
+        "entry": "splash/index.html"
+      }
+    ]
+  }
+}

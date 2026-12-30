@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.1",
+  "id": "org.example.splash-prism",
+  "name": "splash-prism",
+  "displayName": "启动动画 · 棱镜回声",
+  "version": "1.0.0",
+  "description": "玻璃带随光线转动，折射出冰蓝与淡紫色散。",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "hostVersionRange": ">=1.2.0",
+  "trustLevel": "sandboxed",
+  "runtime": "worker",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "entry": {
+    "worker": "dist/worker.js"
+  },
+  "permissions": [
+    "ui.contribute"
+  ],
+  "capabilities": [],
+  "contributes": {
+    "splashAnimations": [
+      {
+        "id": "org.example.splash-prism.main",
+        "title": "棱镜回声",
+        "description": "玻璃带随光线转动，折射出冰蓝与淡紫色散。",
+        "entry": "splash/index.html"
+      }
+    ]
+  }
+}

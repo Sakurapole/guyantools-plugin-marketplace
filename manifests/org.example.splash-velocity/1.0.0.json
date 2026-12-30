@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.1",
+  "id": "org.example.splash-velocity",
+  "name": "splash-velocity",
+  "displayName": "启动动画 · 霓虹疾驰",
+  "version": "1.0.0",
+  "description": "穿过夜幕下的城市，沿着青蓝与绯红光轨加速。",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "hostVersionRange": ">=1.2.0",
+  "trustLevel": "sandboxed",
+  "runtime": "worker",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "entry": {
+    "worker": "dist/worker.js"
+  },
+  "permissions": [
+    "ui.contribute"
+  ],
+  "capabilities": [],
+  "contributes": {
+    "splashAnimations": [
+      {
+        "id": "org.example.splash-velocity.main",
+        "title": "霓虹疾驰",
+        "description": "穿过夜幕下的城市，沿着青蓝与绯红光轨加速。",
+        "entry": "splash/index.html"
+      }
+    ]
+  }
+}

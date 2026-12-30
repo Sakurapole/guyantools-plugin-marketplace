@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.1",
+  "id": "org.example.splash-coast",
+  "name": "splash-coast",
+  "displayName": "启动动画 · 像素晚风",
+  "version": "1.0.0",
+  "description": "落日映着海面，列车驶过海岸高架桥。",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "hostVersionRange": ">=1.2.0",
+  "trustLevel": "sandboxed",
+  "runtime": "worker",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "entry": {
+    "worker": "dist/worker.js"
+  },
+  "permissions": [
+    "ui.contribute"
+  ],
+  "capabilities": [],
+  "contributes": {
+    "splashAnimations": [
+      {
+        "id": "org.example.splash-coast.main",
+        "title": "像素晚风",
+        "description": "落日映着海面，列车驶过海岸高架桥。",
+        "entry": "splash/index.html"
+      }
+    ]
+  }
+}
