@@ -1,0 +1,34 @@
+{
+  "id": "org.example.splash-eclipse",
+  "name": "启动动画 · 日冕初明",
+  "version": "1.0.0",
+  "description": "金色日冕绕过月影，光芒从环的边缘升起。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/org.example.splash-eclipse/1.0.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.splash-eclipse-1.0.0.zip",
+  "packageSha256": "cee239ab4528f825f9463b66389319443fc16bc814e2ed714c435dbeeb644ef6",
+  "manifestSha256": "4f3ebc37d02fcb215c3d0bf772cf095d2d7c73532a6a27c10916e562ae68993e",
+  "contentSha256": "e0b3b4b08654b61961d8f192959df091e9fff8a65ea6dc1076385d7c8f29e40b",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "Ot1iNj4hn/PPOQFaLWOgnTRcbHjyt0ea54immw88801y0rfFlzd4PsOe1XD5kNNUb/kGdCPWF9lhEVNk18IhBA==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  }
+}

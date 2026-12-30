@@ -1,0 +1,34 @@
+{
+  "id": "org.example.splash-ink",
+  "name": "启动动画 · 云水行舟",
+  "version": "1.0.0",
+  "description": "雾从青山间散开，飞鸟和小舟掠过水面。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/org.example.splash-ink/1.0.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.splash-ink-1.0.0.zip",
+  "packageSha256": "7fec3b27c4f324492c562697eda9b05f874f526a221dee0567e14cfd4f1b59c6",
+  "manifestSha256": "e29401abfb729b293f1e5437ae395ac8356c72a509d646239d2a46ee0ce142fe",
+  "contentSha256": "08452eb45a084e6a99b2438559fef44992493f9761a36143a9bed196758c6993",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "zReFPzpVMl4dZ2iC/dkoKy2G1cIy+V6DW0UnES566qWpa2se2vuIuJ26khwZ76u/6ezFG4EcGc4cBpzWOBrGBg==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  }
+}

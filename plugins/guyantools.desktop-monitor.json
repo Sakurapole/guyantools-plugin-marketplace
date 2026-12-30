@@ -1,0 +1,36 @@
+{
+  "id": "guyantools.desktop-monitor",
+  "name": "系统资源监视",
+  "version": "0.1.0",
+  "description": "显示整机 CPU 和内存用量，隐藏或折叠时暂停采样。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/guyantools.desktop-monitor/0.1.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute",
+    "commands.execute",
+    "system.metrics.read"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.desktop-monitor-0.1.0.zip",
+  "packageSha256": "c509d7770253b2b1a28d6ab0f8572d6c446fddb3fae378d0add3bd577f5188a7",
+  "manifestSha256": "a4fc0a94345da20852fc4058ce08687d10d3cf12ae585ccdd5b317d0313d0ff0",
+  "contentSha256": "7efffaf954ddaa462e7b2404154ae02c97343059d401c13f85250a2ff300923e",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "aYtWix2N4uW9UHOLPke6pJu/jHMbjZEGuaCDi0vE1VjUTRQgJ/hSTnNHn4+hrByKnO49RywOazpeYTamdNs5Aw==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  }
+}

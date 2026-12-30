@@ -1,0 +1,36 @@
+{
+  "id": "guyantools.music-source-qq",
+  "name": "QQ音乐音源",
+  "version": "0.1.0",
+  "description": "为 GuYanTools 音乐页提供 QQ 音乐搜索、扫码登录、歌单、播放地址和同步歌词。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/guyantools.music-source-qq/0.1.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "network.fetch",
+    "secrets.self",
+    "background.resident",
+    "process.execute"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.music-source-qq-0.1.0.zip",
+  "packageSha256": "fa0fe2ef970720b8fce9a43e088209ca82925c472cd04a9b49e1f5abdca47514",
+  "manifestSha256": "4e269cdf9226ba5c13b420a1f656a10d36043613da68a40b9698a536755810e2",
+  "contentSha256": "58b503911d0de375507d06b8dbd5eed9ac81043f1c065ca0fe3ef95260b5422f",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "SznAnIKlIqeNKAmUcVxVNZi2h0d6lJ0QMoPFZvehjiXdXmznO2Cz69H6EvisX41GgIQTAHrUYIQMWdQ7QLT9Cg==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  }
+}

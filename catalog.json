@@ -2,22 +2,1077 @@
   "schemaVersion": "1.0",
   "marketplaceId": "sakurapole",
   "name": "Sakurapole GuYanTools Marketplace",
-  "generatedAt": "2026-12-10T00:00:00.000Z",
+  "generatedAt": "2026-12-30T05:20:48.269Z",
   "plugins": [
+    {
+      "id": "guyantools.feed-aggregator",
+      "name": "信息源聚合",
+      "version": "0.1.1",
+      "description": "多源信息聚合 Web 插件：支持 RSS/Atom/JSON Feed 订阅与信息网站规则/智能抓取，提供主页聚合、独立信息源页面与设置页面。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/guyantools.feed-aggregator/0.1.1.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute",
+        "storage.self",
+        "settings.self",
+        "commands.execute",
+        "network.fetch",
+        "network.unrestricted",
+        "navigation.open",
+        "system.clipboard",
+        "observability.logs",
+        "background.run",
+        "system.notifications"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.feed-aggregator-0.1.1.zip",
+      "packageSha256": "551af5897526cb8ba162058eaf406886f7d128b381b5efbc85990af081360c1b",
+      "manifestSha256": "531498b0c9fe8abf0a739dc7487c26315605a5a6fe8e4ba4bfada653d7eb260e",
+      "contentSha256": "fa68e95eb4f5ccf06989f1728b9915a0a792fa7b6dd395f6f1f2c0dbc3d14f40",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "wmeolusPuhfXQa+pQVsjRkuGytXZsSevFLib5NDi/xFB3Jv1AgHghkiME+uVaKgk2OfToPY7tUnUylHTi39MAQ==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "guyantools.download-manager",
+      "name": "并发下载器",
+      "version": "0.2.0",
+      "description": "Web 页面与 Rust 原生核心组合的并发下载器。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/guyantools.download-manager/0.2.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute",
+        "navigation.open",
+        "storage.self",
+        "system.dialog",
+        "system.notifications",
+        "system.clipboard",
+        "files.write",
+        "commands.execute",
+        "jobs.manage",
+        "browser.link.read",
+        "browser.downloads.read",
+        "browser.downloads.takeover",
+        "native.execute",
+        "network.unrestricted",
+        "observability.logs"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.download-manager-0.2.0.zip",
+      "packageSha256": "09fe12ecf666b594e1f95d39b4e0cdca8b0a96a1f7283ee6dad56d06bb1bea67",
+      "manifestSha256": "30fc8a9ecdc96c1f28b9f0f087613c8201d7ec00d362e3f3eeded8260dab052c",
+      "contentSha256": "05219d98d53be597ca37e07f6e77c39ce62538fbf0a5d3659fe37eaada2e8366",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "konrN82NvxwlEsjQaLXNYvcgiYEr3d4qjBudlESI80iO5gDzkdSJcpOMq2GDJZzxOnz4H1AlnqOWHT3IorsqDw==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      },
+      "platforms": [
+        "win32-x64"
+      ]
+    },
+    {
+      "id": "example.browser-notes",
+      "name": "Browser Notes",
+      "version": "0.1.0",
+      "description": "Save selected browser text into plugin storage.",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/example.browser-notes/0.1.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "commands.execute",
+        "browser.selection.read",
+        "storage.self"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/example.browser-notes-0.1.0.zip",
+      "packageSha256": "682eb2b579173bfb88b2a477ddd83904a71427d13cb68f97620dbc7a3a00e75b",
+      "manifestSha256": "3a25326eb9ea8b24b94a5a837a569525b26c7414fb347bab5c7ee9e2daf511eb",
+      "contentSha256": "09e5987ca6f4d4dd75361ddd4979a685613dc95098c229d93e26ef13cddd86a0",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "ETxbTEhHoYLLGHhI4tec6J3MpVVuFhxX5R7W7itCBvaSa8ZNiInVElug0nVi/SNiJdyXriGi9pjZkxL/XnZ4DQ==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "guyantools.desktop-clock",
+      "name": "桌面时钟",
+      "version": "0.1.0",
+      "description": "显示本机日期和时间，按分钟更新。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/guyantools.desktop-clock/0.1.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute",
+        "commands.execute"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.desktop-clock-0.1.0.zip",
+      "packageSha256": "764693094b824656edd24dd05394bcd7726707effe34f5d5f5036dd72f083a52",
+      "manifestSha256": "272b1ccbcb02656a5ab8af6d2bde3ed94580ec5b73a7a2c5cfda1adeec2c745f",
+      "contentSha256": "5623d0562a4d9161f1262c07d2b6026fe799d66048a7d78a88b588f4072df2d3",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "EmP/A0Xrf3EUA5tQZyvJMdjtB1OdxmPzAzkvef4yOnmVrljKQnFlM12gXoCVSkkSZl/M7Dw1vkRkRGvKZc7ICQ==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "org.example.desktop-focus",
+      "name": "桌面专注",
+      "version": "0.1.0",
+      "description": "无需网络的专注计数与目标进度。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/org.example.desktop-focus/0.1.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute",
+        "commands.execute",
+        "storage.self"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.desktop-focus-0.1.0.zip",
+      "packageSha256": "abcc2c4fca908df40e2d8c7ef9150ddff14fa6f4430c05d9af505d9ff72214ce",
+      "manifestSha256": "c9e616f3dac5ffd0e75e5ca06d9f3aa8fb698f44c0f175b80cf479792fb696d5",
+      "contentSha256": "f422d48e792974fe940e127bb8cde7de1340fbd9a1050c1ef9cb69881e9f8f01",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "DzsAZVPCJLce6JfyhH0Uw+ubQC2qUgD3irzAvFnlDdMix8O6oxFxa4H8Hg/59NvlGV2rS+FdjOXx9n/ggCOyAA==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "guyantools.desktop-monitor",
+      "name": "系统资源监视",
+      "version": "0.1.0",
+      "description": "显示整机 CPU 和内存用量，隐藏或折叠时暂停采样。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/guyantools.desktop-monitor/0.1.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute",
+        "commands.execute",
+        "system.metrics.read"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.desktop-monitor-0.1.0.zip",
+      "packageSha256": "c509d7770253b2b1a28d6ab0f8572d6c446fddb3fae378d0add3bd577f5188a7",
+      "manifestSha256": "a4fc0a94345da20852fc4058ce08687d10d3cf12ae585ccdd5b317d0313d0ff0",
+      "contentSha256": "7efffaf954ddaa462e7b2404154ae02c97343059d401c13f85250a2ff300923e",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "aYtWix2N4uW9UHOLPke6pJu/jHMbjZEGuaCDi0vE1VjUTRQgJ/hSTnNHn4+hrByKnO49RywOazpeYTamdNs5Aw==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "guyantools.desktop-notes",
+      "name": "桌面便签",
+      "version": "0.1.0",
+      "description": "每张便签单独保存，双击正文可编辑。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/guyantools.desktop-notes/0.1.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute",
+        "commands.execute"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.desktop-notes-0.1.0.zip",
+      "packageSha256": "1acb8001b2402b731c7caa2e17d49f3ebb84fce28e719eb720409430f7b55741",
+      "manifestSha256": "8ea3578777ee858f55902aa0faa95bf8db6b1ffc6a8d60eed7dc6eb9138068e4",
+      "contentSha256": "e5d5a0e9d2d77d8e98d5515812c2027ef6ffbacdb64047641f8bd910dc0b2d50",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "1ZywCFYoaG7+fwgp4uojTa/nGRJE4etZ1rST2SwrjPZ77MpZfGEKN5jbO3S5g+l/qsiKNM6SB3i+05u+BAfuDw==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "org.example.desktop-resources",
+      "name": "桌面资源监视",
+      "version": "0.1.0",
+      "description": "在桌面显示 CPU 和内存使用率的近期变化。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/org.example.desktop-resources/0.1.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute",
+        "system.metrics.read"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.desktop-resources-0.1.0.zip",
+      "packageSha256": "fecdb26b112d57ac9432bab3cd2b1c07c7d46948c94ced965ea605fcb85a70b8",
+      "manifestSha256": "43647f077dd6da80ba2ca637804dce274f511e1212d7b702a111612ff093fefb",
+      "contentSha256": "d6c0b264dfd405166b3d2eac203596e8670fe6dcbc048bfb81115649cf04da3e",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "5FFKZoAot7iZoU3tnuD33LGBvWURC6Zje4f2PF7fct5nFcXDGL2YDsrmuPwVXRMjxU17P1UZnarGzCnd9JaZBA==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "guyantools.hello-plugin",
+      "name": "Hello Plugin",
+      "version": "0.2.0",
+      "description": "GuYanTools 插件开发示例：页面、命令、私有存储、工作区和受控网络请求。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/guyantools.hello-plugin/0.2.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute",
+        "storage.self",
+        "settings.self",
+        "commands.execute",
+        "workspace.read",
+        "network.fetch"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.hello-plugin-0.2.0.zip",
+      "packageSha256": "e47c5e4d8cbc7d2a54b6da0d02b1ff0abc4139d7feb8b3b1ff06d8dd8b918a5c",
+      "manifestSha256": "83df02d44bba8b43f71bef25842dfc8a4b00635ea595cfd4ce9148f9c838939a",
+      "contentSha256": "496332359462dec83339b7c4bfe9f2c7bedbcc108170aa4384066180eb331219",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "DwqKmB2g0vgbcgVBniWfIFr4TGqGxAAI47ePUXOO3hpw5khbYTgS4i7/pY6shcePvaILJLtsc4nxiFYVnUBDAA==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "guyantools.remote-dashboard",
+      "name": "Remote Dashboard",
+      "version": "0.1.0",
+      "description": "Offline dashboard for recurring tasks using Remote UI v1",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/guyantools.remote-dashboard/0.1.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute",
+        "storage.self",
+        "workspace.read"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.remote-dashboard-0.1.0.zip",
+      "packageSha256": "067e5e71372471b6af173fa584b240bab1f4d3d594ec5d7eedae3f8cec486be3",
+      "manifestSha256": "1a162cf106c17eb58989bf12fb6c0efc834c7ec5562253b2514126e92fb8b2d4",
+      "contentSha256": "6287113a4e3036a9f0db80f5f489f3bda1203706c2d026fb6e253a99216bb31b",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "mpIzpJSD3IBePXmtpzBH+eyupvzwDOSe9cS7hKYfklE6sUPbdawQkPKENcMxQkAJah0nw1WSvTe87HwLxS2dBA==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "guyantools.music-source-netease",
+      "name": "网易云音乐音源",
+      "version": "0.1.0",
+      "description": "为 GuYanTools 内置音乐功能提供网易云搜索、播放地址和歌词。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/guyantools.music-source-netease/0.1.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "network.fetch",
+        "settings.self",
+        "secrets.self",
+        "background.resident",
+        "process.execute"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.music-source-netease-0.1.0.zip",
+      "packageSha256": "af5dd02c340d18e796a2df219e35824ba6022069189ea68b82ff02d604e69e33",
+      "manifestSha256": "4b6615a5b069a195b65a1a9c0b6df6b814e259010e0763181c8a27041250ddf7",
+      "contentSha256": "a89c86dd1263b79ba7eaa98d9b37012d5256b050954fd831b55d376f613ee669",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "O3Xrgy2hoAMfl4HuBi8BefVqSda31VcdMfqOVMpT375bYHWS+6jqSRnvKnu0+ChLsMFuygRM5WxehGoqngV4Dg==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "guyantools.music-source-qq",
+      "name": "QQ音乐音源",
+      "version": "0.1.0",
+      "description": "为 GuYanTools 音乐页提供 QQ 音乐搜索、扫码登录、歌单、播放地址和同步歌词。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/guyantools.music-source-qq/0.1.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "network.fetch",
+        "secrets.self",
+        "background.resident",
+        "process.execute"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.music-source-qq-0.1.0.zip",
+      "packageSha256": "fa0fe2ef970720b8fce9a43e088209ca82925c472cd04a9b49e1f5abdca47514",
+      "manifestSha256": "4e269cdf9226ba5c13b420a1f656a10d36043613da68a40b9698a536755810e2",
+      "contentSha256": "58b503911d0de375507d06b8dbd5eed9ac81043f1c065ca0fe3ef95260b5422f",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "SznAnIKlIqeNKAmUcVxVNZi2h0d6lJ0QMoPFZvehjiXdXmznO2Cz69H6EvisX41GgIQTAHrUYIQMWdQ7QLT9Cg==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "guyantools.screen-off",
+      "name": "关闭屏幕",
+      "version": "0.1.1",
+      "description": "从首页让 Windows 显示器息屏，点击鼠标唤醒。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/guyantools.screen-off/0.1.1.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute",
+        "commands.execute",
+        "process.execute"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.screen-off-0.1.1.zip",
+      "packageSha256": "7c554502bed66e3771e8bdf2ca4a19c7396c339e0cdafdded5d1b5f9d475d769",
+      "manifestSha256": "e6fa0cdf875fe038b26eb48a0d4cfe133fa1ed10072095c4a274388a84548522",
+      "contentSha256": "20aa260ac89f17162241e92c2567c4c7d6c7f30ed27c8dba31e81ecc6a58b6b3",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "90+zIGg6H81hOtu6YFNH5/Z0T4TBwqtkaO12CuEc+ypiFWBw4rfmYRVjSVBL8y81DDUi+X3DyWg9CS5/XXDmCA==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      },
+      "platforms": [
+        "win32-x64"
+      ]
+    },
+    {
+      "id": "org.example.splash-abyss",
+      "name": "启动动画 · 深海浮光",
+      "version": "1.0.0",
+      "description": "水母在深海光束中舒展，触须随水流摆动。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/org.example.splash-abyss/1.0.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.splash-abyss-1.0.0.zip",
+      "packageSha256": "6e3885781e5c4f782cd8aa008be2f34bafa9127cb2b9f86d998063c4616198cd",
+      "manifestSha256": "33a0f6498391c20c47737169aec4c8aa9c2c79089b1fefca1c2cd86c714272ce",
+      "contentSha256": "6c04240e7949b8f64c9dcf153f4a2e5f34fe814f259177c4738fce54cc7dbb04",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "m1Uj5KahByffi5sCTBdOi3ZXjt0uoh4BAsl7gF5u0a5uyA63KIfT6ZyJKv2haqLsDQrEP/5S1hawYv4Kwu9mAQ==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "org.example.splash-coast",
+      "name": "启动动画 · 像素晚风",
+      "version": "1.0.0",
+      "description": "落日映着海面，列车驶过海岸高架桥。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/org.example.splash-coast/1.0.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.splash-coast-1.0.0.zip",
+      "packageSha256": "bf888c190613312ee95606d50b704ecd466246b307a208a552efd56670bb1354",
+      "manifestSha256": "c8f018659b20d6014865985dedf8a4348fe6f342cf5c99d17d250dae88120ea2",
+      "contentSha256": "83fd3c22719d1efcdf9175ae333ca30085c9ef1b88a775da27d5500cf5ae6240",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "OrH0BQtp4cQeuOLglqWiBHLTbQzSbFgAHGeAR6vKWIBDChPBaqzjkKreQ7v41j7qzVd0ganGznemsNGh03UECg==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "org.example.splash-eclipse",
+      "name": "启动动画 · 日冕初明",
+      "version": "1.0.0",
+      "description": "金色日冕绕过月影，光芒从环的边缘升起。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/org.example.splash-eclipse/1.0.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.splash-eclipse-1.0.0.zip",
+      "packageSha256": "cee239ab4528f825f9463b66389319443fc16bc814e2ed714c435dbeeb644ef6",
+      "manifestSha256": "4f3ebc37d02fcb215c3d0bf772cf095d2d7c73532a6a27c10916e562ae68993e",
+      "contentSha256": "e0b3b4b08654b61961d8f192959df091e9fff8a65ea6dc1076385d7c8f29e40b",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "Ot1iNj4hn/PPOQFaLWOgnTRcbHjyt0ea54immw88801y0rfFlzd4PsOe1XD5kNNUb/kGdCPWF9lhEVNk18IhBA==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "org.example.splash-ink",
+      "name": "启动动画 · 云水行舟",
+      "version": "1.0.0",
+      "description": "雾从青山间散开，飞鸟和小舟掠过水面。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/org.example.splash-ink/1.0.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.splash-ink-1.0.0.zip",
+      "packageSha256": "7fec3b27c4f324492c562697eda9b05f874f526a221dee0567e14cfd4f1b59c6",
+      "manifestSha256": "e29401abfb729b293f1e5437ae395ac8356c72a509d646239d2a46ee0ce142fe",
+      "contentSha256": "08452eb45a084e6a99b2438559fef44992493f9761a36143a9bed196758c6993",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "zReFPzpVMl4dZ2iC/dkoKy2G1cIy+V6DW0UnES566qWpa2se2vuIuJ26khwZ76u/6ezFG4EcGc4cBpzWOBrGBg==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "org.example.splash-prism",
+      "name": "启动动画 · 棱镜回声",
+      "version": "1.0.0",
+      "description": "玻璃带随光线转动，折射出冰蓝与淡紫色散。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/org.example.splash-prism/1.0.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.splash-prism-1.0.0.zip",
+      "packageSha256": "8ecb8cd8447a47fcfdec83230dd76e106ca0cdf4c65861683546162948850f92",
+      "manifestSha256": "bdf9bf613cffea6bc97140733130c822260e04783e3115ea8e379933c35e2f9e",
+      "contentSha256": "791722dfc5c3d1cd82b2546f60025c82aa968dc55b512225ed8d5fa6b0c06157",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "3g2nRjjPNrMk+5We2msR70faSto7nQJURD1qWpremYSHw/6YcZ5LJ3MZ86UnC1GfUe8EOaZiEQ+O9HQW5zmVAw==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "org.example.splash-velocity",
+      "name": "启动动画 · 霓虹疾驰",
+      "version": "1.0.0",
+      "description": "穿过夜幕下的城市，沿着青蓝与绯红光轨加速。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/org.example.splash-velocity/1.0.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.splash-velocity-1.0.0.zip",
+      "packageSha256": "af575bfb2e8a6476f39bfd895b9cc1e8acaffb35b7589160ccc0d217a9cd8975",
+      "manifestSha256": "9a4a910215b3f05e3faf76ddb4892482d7575c30bc99ecf3d6ceb8d062521c3f",
+      "contentSha256": "47f68dafdbdcbf08ce61d11de3542500d6e8e5a60c81ac5501d154493061e851",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "uCSLY16Oi9BE0A7nwxibaIgpYGzh3Z9QIbAAxeWFJTB7m5gvviVrpWGItiwLMV/ZEZlXn9KHjvRw1pajsIb2Bw==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "org.example.splash-linea",
+      "name": "映线",
+      "version": "2.0.0",
+      "description": "将本地图片、视频或壁纸转码素材转换成从白描到原色的启动动画，支持选帧与时间轴编辑。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/org.example.splash-linea/2.0.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute",
+        "storage.self"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.splash-linea-2.0.0.zip",
+      "packageSha256": "a028357b1635784626a0ac97fcbdf5780e1e3f33654cf329c7f53663b859d8b5",
+      "manifestSha256": "7d2efbbc1321be52f1c2e15e30ad08b380f94ae100cc17dc2bd6299f50851e03",
+      "contentSha256": "eb679cbef563898d95af86d00073db57805ee1d0fb21b4b472796d14a0e6c8e4",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "ap8ZdUINM+38gJ7Vb9JFxLuj1fsoNMLxHr9tVwRl3jpbJInf/JfLP3zYrJMEUfJJNABLAREwPQK3mis523GICw==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    },
+    {
+      "id": "guyantools.desktop-lyrics",
+      "name": "桌面歌词",
+      "version": "0.1.0",
+      "description": "在置顶窗口中载入 LRC 歌词，跟随系统媒体播放进度逐行显示。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/guyantools.desktop-lyrics/0.1.0.json",
+      "hostVersionRange": ">=1.1.0",
+      "pluginApiVersion": "1.0.0",
+      "runtime": "native-ui",
+      "trustLevel": "trusted",
+      "nativeUi": {
+        "backend": "slint",
+        "protocolVersion": 1,
+        "tokensVersion": "1.0.0",
+        "entry": {
+          "win32": "bin/desktop-lyrics.exe"
+        },
+        "windows": [
+          {
+            "id": "lyrics",
+            "role": "desktop-widget",
+            "alwaysOnTop": true,
+            "frameless": true,
+            "transparent": true
+          }
+        ]
+      },
+      "permissions": [
+        "ui.native-window",
+        "ui.contribute",
+        "commands.execute",
+        "media.preview",
+        "system.dialog",
+        "files.read"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.desktop-lyrics-0.1.0.zip",
+      "packageSha256": "3a64d39bb1030476616fd35adfd3ed1ad3374a9fad938077e45c454365d6e6f5",
+      "manifestSha256": "e0c424b6955489c502177d1d8eb1ce226f670c2810e6a54e3057ed188478579a",
+      "contentSha256": "d683ea50cb509bff42eb44e2109062b8de226d4cca1ea3fb168454590b05ccde",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "qBdgwxgIQ6t2U92JTx8AdmYb5vFJW4tGDi5Ocv8Xfs7bhSht/bfWDesBPEeJmZ5c6DAQ0KiM8ahJmc0i3mNADQ==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      },
+      "platforms": [
+        "win32-x64"
+      ]
+    },
+    {
+      "id": "guyantools.image-viewer",
+      "name": "图片查看器",
+      "version": "0.1.0",
+      "description": "打开本地图片，拖动平移、缩放细节或适应窗口。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/guyantools.image-viewer/0.1.0.json",
+      "hostVersionRange": ">=1.1.0",
+      "pluginApiVersion": "1.0.0",
+      "runtime": "native-ui",
+      "trustLevel": "trusted",
+      "nativeUi": {
+        "backend": "wgpu",
+        "protocolVersion": 1,
+        "tokensVersion": "1.0.0",
+        "entry": {
+          "win32": "bin/image-viewer.exe"
+        },
+        "windows": [
+          {
+            "id": "viewer",
+            "role": "tool-window"
+          }
+        ]
+      },
+      "permissions": [
+        "ui.native-window",
+        "system.dialog",
+        "files.read",
+        "commands.execute"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.image-viewer-0.1.0.zip",
+      "packageSha256": "58043dbf40d2348ca3a98803a7bdf0a865e50b3985e8104b1fc8732fd44c944e",
+      "manifestSha256": "0ad5b8e67752a2c78e5928d91ecfa06952de9b06c4c01beaacc4a2662ab72718",
+      "contentSha256": "b0b7e3b7ec6ca24d89aadfa6d0a4bfbcfb93ed1d2eb457d0f4f289172a3fbb31",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "NxivJSU5GdORUJ91YYS0vnt3ZcO1A1pJpH+T+W02zrBVrXuszPtbj3/3ZKRGzleNkGcshqnIIaj22dLfR4bsBA==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      },
+      "platforms": [
+        "win32-x64"
+      ]
+    },
+    {
+      "id": "guyantools.lyric-island",
+      "name": "灵动词岛",
+      "version": "0.1.0",
+      "description": "跟随 Windows 正在播放的音乐，自动匹配同步歌词。在屏幕顶部或自由拖动的小岛上显示，支持逐词高亮和设备延迟补偿。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/guyantools.lyric-island/0.1.0.json",
+      "hostVersionRange": ">=1.1.0",
+      "pluginApiVersion": "1.0.0",
+      "runtime": "native-ui",
+      "trustLevel": "trusted",
+      "nativeUi": {
+        "backend": "slint",
+        "protocolVersion": 1,
+        "tokensVersion": "1.0.0",
+        "entry": {
+          "win32": "bin/lyric-island.exe"
+        },
+        "publicHttpsEndpoints": [
+          "https://music.163.com/api/search/get",
+          "https://music.163.com/api/song/lyric",
+          "https://c.y.qq.com/soso/fcgi-bin/client_search_cp",
+          "https://c.y.qq.com/lyric/fcgi-bin/fcg_query_lyric_new.fcg",
+          "https://lrclib.net/api/search"
+        ],
+        "windows": [
+          {
+            "id": "settings",
+            "role": "tool-window"
+          },
+          {
+            "id": "island",
+            "role": "desktop-widget",
+            "alwaysOnTop": true,
+            "frameless": true,
+            "transparent": true
+          }
+        ]
+      },
+      "permissions": [
+        "ui.native-window",
+        "ui.contribute",
+        "ui.tray",
+        "commands.execute",
+        "media.preview",
+        "observability.logs",
+        "network.fetch",
+        "storage.self",
+        "system.shortcuts",
+        "system.dialog",
+        "files.read"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.lyric-island-0.1.0.zip",
+      "packageSha256": "3e273140cff79e1fa68452e5b21de32325beb4a5ccdfa2e07c89ac81cd789b60",
+      "manifestSha256": "695c15594ee80a20d8534f3d00d63184ac47a56e011a1b6742c8680f263d00e0",
+      "contentSha256": "d067c803a81aac9465f10a9fa788d841238f005155472a27a6e8af213ae7a3f9",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "tl7sm3ukUWovO1kHdKRAW2NN80e4GxY1LEd7NWBWyeFZgWcfA9DkteUMNSH62xEFS2a1yXb0ljwY5f1RNUnxDg==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      },
+      "platforms": [
+        "win32-x64"
+      ]
+    },
+    {
+      "id": "guyantools.text-editor",
+      "name": "文本编辑器",
+      "version": "0.1.0",
+      "description": "并排查看文稿列表与编辑区，打开、编辑和保存 UTF-8 文本。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/guyantools.text-editor/0.1.0.json",
+      "hostVersionRange": ">=1.1.0",
+      "pluginApiVersion": "1.0.0",
+      "runtime": "native-ui",
+      "trustLevel": "trusted",
+      "nativeUi": {
+        "backend": "gpui",
+        "protocolVersion": 1,
+        "tokensVersion": "1.0.0",
+        "entry": {
+          "win32": "bin/text-editor.exe"
+        },
+        "windows": [
+          {
+            "id": "editor",
+            "role": "tool-window",
+            "alwaysOnTop": false,
+            "frameless": false,
+            "transparent": false
+          }
+        ]
+      },
+      "permissions": [
+        "ui.native-window",
+        "system.dialog",
+        "files.read",
+        "files.write",
+        "system.clipboard",
+        "commands.execute"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.text-editor-0.1.0.zip",
+      "packageSha256": "5ef781760c72ef54c9a84435846fbb5d95f984c8ae10ec9484fd111f8f0a9db6",
+      "manifestSha256": "9b81bd9363e788d9084516e591d2ed9b4557794bf3970e7e3c7337ed6a055e35",
+      "contentSha256": "e509a12aac9a0a3250a5dd0bdc31f733a66bcd3e9f839d893d5ecc11a6e00357",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "HlmnwfBN+8hR6NenwH7ZrUzTEQ1uq8Y4cM945m5Qq11vEBDQcnVj5aXG9gc4KxtaILJs85Fb/yw/oVOlQRU/Ag==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      },
+      "platforms": [
+        "win32-x64"
+      ]
+    },
+    {
+      "id": "guyantools.wallpaper-engine",
+      "name": "动态壁纸控制器",
+      "version": "0.1.0",
+      "description": "在桌面卡片中控制已运行的 Wallpaper Engine。请在播放器中先设置播放列表，下一张会作用于所有屏幕。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/guyantools.wallpaper-engine/0.1.0.json",
+      "hostVersionRange": ">=1.1.0",
+      "pluginApiVersion": "1.0.0",
+      "runtime": "native-ui",
+      "trustLevel": "trusted",
+      "nativeUi": {
+        "backend": "slint",
+        "protocolVersion": 1,
+        "tokensVersion": "1.0.0",
+        "entry": {
+          "win32": "bin/wallpaper-engine.exe"
+        },
+        "windows": [
+          {
+            "id": "controls",
+            "role": "desktop-widget"
+          }
+        ]
+      },
+      "permissions": [
+        "ui.native-window",
+        "ui.contribute",
+        "commands.execute"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.wallpaper-engine-0.1.0.zip",
+      "packageSha256": "89df09bc8e3d3870839e7f4c5b3e860f9c720852a817ec3941f00e9ceb649053",
+      "manifestSha256": "4746f0494c8a177e379df718bcd1245d4e82376af9386e3e267ed06082592403",
+      "contentSha256": "58a01cb6331650b25647bf1674d16a4f120969daa3f098f64844ae24719ec85e",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "cWADhF1EItCU/OyaCoDOyU/QehkfIjBIBoF189sCBBGhY6vmYq0/i7sbJ3MpAI4eqMXrEdxdX5QrpIdEuEvuAw==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      },
+      "platforms": [
+        "win32-x64"
+      ]
+    },
     {
       "id": "guyantools.bilibili-media",
       "name": "Bilibili Media",
       "version": "0.2.7",
       "description": "Bilibili URL parsing and media orchestration plugin.",
       "hostVersionRange": ">=1.0.0",
-      "permissions": ["network.fetch", "downloads.manage", "jobs.manage", "files.read", "files.write", "tools.ffmpeg", "media.preview", "media.transcode", "media.tag", "system.dialog", "storage.self", "secrets.self", "ui.contribute", "observability.logs"],
-      "capabilities": [{ "id": "guyantools.bilibili-media.source", "kind": "media-source", "operations": ["resolve", "select-stream", "metadata"], "match": { "hosts": ["bilibili.com", "b23.tv"] } }],
+      "permissions": [
+        "network.fetch",
+        "downloads.manage",
+        "jobs.manage",
+        "files.read",
+        "files.write",
+        "tools.ffmpeg",
+        "media.preview",
+        "media.transcode",
+        "media.tag",
+        "system.dialog",
+        "storage.self",
+        "secrets.self",
+        "ui.contribute",
+        "observability.logs"
+      ],
+      "capabilities": [
+        {
+          "id": "guyantools.bilibili-media.source",
+          "kind": "media-source",
+          "operations": [
+            "resolve",
+            "select-stream",
+            "metadata"
+          ],
+          "match": {
+            "hosts": [
+              "bilibili.com",
+              "b23.tv"
+            ]
+          }
+        }
+      ],
       "manifestPath": "guyantools.plugin.json",
       "trustLevel": "sandboxed",
       "repository": "https://github.com/Sakurapole/guyantools-bilibili-media",
       "ref": "8e1a3bf7a0339163ee7621838c71fcbe2567abee",
       "refType": "commit",
-      "resolvedCommit": "8e1a3bf7a0339163ee7621838c71fcbe2567abee"
+      "resolvedCommit": "8e1a3bf7a0339163ee7621838c71fcbe2567abee",
+      "runtime": "ui"
     }
-  ]
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "1Nv2Lf23Lq75XSt/9YNBsSVtf1cjIu99gJBosExgyKCJ4g7F/zQIOezYIJ/g6erf+lQnm331AuMX6PWyPfWyCA==",
+    "signedAt": "2026-12-30T05:20:48.479Z"
+  }
 }

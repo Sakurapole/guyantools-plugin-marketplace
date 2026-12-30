@@ -1,0 +1,35 @@
+{
+  "id": "example.browser-notes",
+  "name": "Browser Notes",
+  "version": "0.1.0",
+  "description": "Save selected browser text into plugin storage.",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/example.browser-notes/0.1.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "commands.execute",
+    "browser.selection.read",
+    "storage.self"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/example.browser-notes-0.1.0.zip",
+  "packageSha256": "682eb2b579173bfb88b2a477ddd83904a71427d13cb68f97620dbc7a3a00e75b",
+  "manifestSha256": "3a25326eb9ea8b24b94a5a837a569525b26c7414fb347bab5c7ee9e2daf511eb",
+  "contentSha256": "09e5987ca6f4d4dd75361ddd4979a685613dc95098c229d93e26ef13cddd86a0",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "ETxbTEhHoYLLGHhI4tec6J3MpVVuFhxX5R7W7itCBvaSa8ZNiInVElug0nVi/SNiJdyXriGi9pjZkxL/XnZ4DQ==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  }
+}

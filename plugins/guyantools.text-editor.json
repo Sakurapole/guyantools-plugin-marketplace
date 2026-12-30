@@ -1,0 +1,56 @@
+{
+  "id": "guyantools.text-editor",
+  "name": "文本编辑器",
+  "version": "0.1.0",
+  "description": "并排查看文稿列表与编辑区，打开、编辑和保存 UTF-8 文本。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/guyantools.text-editor/0.1.0.json",
+  "hostVersionRange": ">=1.1.0",
+  "pluginApiVersion": "1.0.0",
+  "runtime": "native-ui",
+  "trustLevel": "trusted",
+  "nativeUi": {
+    "backend": "gpui",
+    "protocolVersion": 1,
+    "tokensVersion": "1.0.0",
+    "entry": {
+      "win32": "bin/text-editor.exe"
+    },
+    "windows": [
+      {
+        "id": "editor",
+        "role": "tool-window",
+        "alwaysOnTop": false,
+        "frameless": false,
+        "transparent": false
+      }
+    ]
+  },
+  "permissions": [
+    "ui.native-window",
+    "system.dialog",
+    "files.read",
+    "files.write",
+    "system.clipboard",
+    "commands.execute"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.text-editor-0.1.0.zip",
+  "packageSha256": "5ef781760c72ef54c9a84435846fbb5d95f984c8ae10ec9484fd111f8f0a9db6",
+  "manifestSha256": "9b81bd9363e788d9084516e591d2ed9b4557794bf3970e7e3c7337ed6a055e35",
+  "contentSha256": "e509a12aac9a0a3250a5dd0bdc31f733a66bcd3e9f839d893d5ecc11a6e00357",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "HlmnwfBN+8hR6NenwH7ZrUzTEQ1uq8Y4cM945m5Qq11vEBDQcnVj5aXG9gc4KxtaILJs85Fb/yw/oVOlQRU/Ag==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  },
+  "platforms": [
+    "win32-x64"
+  ]
+}

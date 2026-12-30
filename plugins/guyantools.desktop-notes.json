@@ -1,0 +1,35 @@
+{
+  "id": "guyantools.desktop-notes",
+  "name": "桌面便签",
+  "version": "0.1.0",
+  "description": "每张便签单独保存，双击正文可编辑。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/guyantools.desktop-notes/0.1.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute",
+    "commands.execute"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.desktop-notes-0.1.0.zip",
+  "packageSha256": "1acb8001b2402b731c7caa2e17d49f3ebb84fce28e719eb720409430f7b55741",
+  "manifestSha256": "8ea3578777ee858f55902aa0faa95bf8db6b1ffc6a8d60eed7dc6eb9138068e4",
+  "contentSha256": "e5d5a0e9d2d77d8e98d5515812c2027ef6ffbacdb64047641f8bd910dc0b2d50",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "1ZywCFYoaG7+fwgp4uojTa/nGRJE4etZ1rST2SwrjPZ77MpZfGEKN5jbO3S5g+l/qsiKNM6SB3i+05u+BAfuDw==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  }
+}

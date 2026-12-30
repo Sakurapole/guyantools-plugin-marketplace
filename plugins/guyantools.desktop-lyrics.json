@@ -1,0 +1,56 @@
+{
+  "id": "guyantools.desktop-lyrics",
+  "name": "桌面歌词",
+  "version": "0.1.0",
+  "description": "在置顶窗口中载入 LRC 歌词，跟随系统媒体播放进度逐行显示。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/guyantools.desktop-lyrics/0.1.0.json",
+  "hostVersionRange": ">=1.1.0",
+  "pluginApiVersion": "1.0.0",
+  "runtime": "native-ui",
+  "trustLevel": "trusted",
+  "nativeUi": {
+    "backend": "slint",
+    "protocolVersion": 1,
+    "tokensVersion": "1.0.0",
+    "entry": {
+      "win32": "bin/desktop-lyrics.exe"
+    },
+    "windows": [
+      {
+        "id": "lyrics",
+        "role": "desktop-widget",
+        "alwaysOnTop": true,
+        "frameless": true,
+        "transparent": true
+      }
+    ]
+  },
+  "permissions": [
+    "ui.native-window",
+    "ui.contribute",
+    "commands.execute",
+    "media.preview",
+    "system.dialog",
+    "files.read"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.desktop-lyrics-0.1.0.zip",
+  "packageSha256": "3a64d39bb1030476616fd35adfd3ed1ad3374a9fad938077e45c454365d6e6f5",
+  "manifestSha256": "e0c424b6955489c502177d1d8eb1ce226f670c2810e6a54e3057ed188478579a",
+  "contentSha256": "d683ea50cb509bff42eb44e2109062b8de226d4cca1ea3fb168454590b05ccde",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "qBdgwxgIQ6t2U92JTx8AdmYb5vFJW4tGDi5Ocv8Xfs7bhSht/bfWDesBPEeJmZ5c6DAQ0KiM8ahJmc0i3mNADQ==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  },
+  "platforms": [
+    "win32-x64"
+  ]
+}

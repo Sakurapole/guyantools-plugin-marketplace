@@ -1,0 +1,51 @@
+{
+  "id": "guyantools.download-manager",
+  "name": "并发下载器",
+  "version": "0.2.0",
+  "description": "Web 页面与 Rust 原生核心组合的并发下载器。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/guyantools.download-manager/0.2.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute",
+    "navigation.open",
+    "storage.self",
+    "system.dialog",
+    "system.notifications",
+    "system.clipboard",
+    "files.write",
+    "commands.execute",
+    "jobs.manage",
+    "browser.link.read",
+    "browser.downloads.read",
+    "browser.downloads.takeover",
+    "native.execute",
+    "network.unrestricted",
+    "observability.logs"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.download-manager-0.2.0.zip",
+  "packageSha256": "09fe12ecf666b594e1f95d39b4e0cdca8b0a96a1f7283ee6dad56d06bb1bea67",
+  "manifestSha256": "30fc8a9ecdc96c1f28b9f0f087613c8201d7ec00d362e3f3eeded8260dab052c",
+  "contentSha256": "05219d98d53be597ca37e07f6e77c39ce62538fbf0a5d3659fe37eaada2e8366",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "konrN82NvxwlEsjQaLXNYvcgiYEr3d4qjBudlESI80iO5gDzkdSJcpOMq2GDJZzxOnz4H1AlnqOWHT3IorsqDw==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  },
+  "platforms": [
+    "win32-x64"
+  ]
+}

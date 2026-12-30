@@ -1,0 +1,36 @@
+{
+  "id": "guyantools.remote-dashboard",
+  "name": "Remote Dashboard",
+  "version": "0.1.0",
+  "description": "Offline dashboard for recurring tasks using Remote UI v1",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/guyantools.remote-dashboard/0.1.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute",
+    "storage.self",
+    "workspace.read"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.remote-dashboard-0.1.0.zip",
+  "packageSha256": "067e5e71372471b6af173fa584b240bab1f4d3d594ec5d7eedae3f8cec486be3",
+  "manifestSha256": "1a162cf106c17eb58989bf12fb6c0efc834c7ec5562253b2514126e92fb8b2d4",
+  "contentSha256": "6287113a4e3036a9f0db80f5f489f3bda1203706c2d026fb6e253a99216bb31b",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "mpIzpJSD3IBePXmtpzBH+eyupvzwDOSe9cS7hKYfklE6sUPbdawQkPKENcMxQkAJah0nw1WSvTe87HwLxS2dBA==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  }
+}

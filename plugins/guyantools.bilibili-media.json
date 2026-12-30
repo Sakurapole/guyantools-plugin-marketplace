@@ -42,5 +42,6 @@
   "repository": "https://github.com/Sakurapole/guyantools-bilibili-media",
   "ref": "8e1a3bf7a0339163ee7621838c71fcbe2567abee",
   "refType": "commit",
-  "resolvedCommit": "8e1a3bf7a0339163ee7621838c71fcbe2567abee"
+  "resolvedCommit": "8e1a3bf7a0339163ee7621838c71fcbe2567abee",
+  "runtime": "ui"
 }

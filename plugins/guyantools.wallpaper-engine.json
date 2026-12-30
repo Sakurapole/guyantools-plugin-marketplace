@@ -1,0 +1,50 @@
+{
+  "id": "guyantools.wallpaper-engine",
+  "name": "动态壁纸控制器",
+  "version": "0.1.0",
+  "description": "在桌面卡片中控制已运行的 Wallpaper Engine。请在播放器中先设置播放列表，下一张会作用于所有屏幕。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/guyantools.wallpaper-engine/0.1.0.json",
+  "hostVersionRange": ">=1.1.0",
+  "pluginApiVersion": "1.0.0",
+  "runtime": "native-ui",
+  "trustLevel": "trusted",
+  "nativeUi": {
+    "backend": "slint",
+    "protocolVersion": 1,
+    "tokensVersion": "1.0.0",
+    "entry": {
+      "win32": "bin/wallpaper-engine.exe"
+    },
+    "windows": [
+      {
+        "id": "controls",
+        "role": "desktop-widget"
+      }
+    ]
+  },
+  "permissions": [
+    "ui.native-window",
+    "ui.contribute",
+    "commands.execute"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.wallpaper-engine-0.1.0.zip",
+  "packageSha256": "89df09bc8e3d3870839e7f4c5b3e860f9c720852a817ec3941f00e9ceb649053",
+  "manifestSha256": "4746f0494c8a177e379df718bcd1245d4e82376af9386e3e267ed06082592403",
+  "contentSha256": "58a01cb6331650b25647bf1674d16a4f120969daa3f098f64844ae24719ec85e",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "cWADhF1EItCU/OyaCoDOyU/QehkfIjBIBoF189sCBBGhY6vmYq0/i7sbJ3MpAI4eqMXrEdxdX5QrpIdEuEvuAw==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  },
+  "platforms": [
+    "win32-x64"
+  ]
+}

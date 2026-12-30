@@ -1,0 +1,36 @@
+{
+  "id": "org.example.desktop-focus",
+  "name": "桌面专注",
+  "version": "0.1.0",
+  "description": "无需网络的专注计数与目标进度。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/org.example.desktop-focus/0.1.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute",
+    "commands.execute",
+    "storage.self"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.desktop-focus-0.1.0.zip",
+  "packageSha256": "abcc2c4fca908df40e2d8c7ef9150ddff14fa6f4430c05d9af505d9ff72214ce",
+  "manifestSha256": "c9e616f3dac5ffd0e75e5ca06d9f3aa8fb698f44c0f175b80cf479792fb696d5",
+  "contentSha256": "f422d48e792974fe940e127bb8cde7de1340fbd9a1050c1ef9cb69881e9f8f01",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "DzsAZVPCJLce6JfyhH0Uw+ubQC2qUgD3irzAvFnlDdMix8O6oxFxa4H8Hg/59NvlGV2rS+FdjOXx9n/ggCOyAA==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  }
+}

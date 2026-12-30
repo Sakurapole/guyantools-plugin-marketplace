@@ -1,0 +1,39 @@
+{
+  "id": "guyantools.hello-plugin",
+  "name": "Hello Plugin",
+  "version": "0.2.0",
+  "description": "GuYanTools 插件开发示例：页面、命令、私有存储、工作区和受控网络请求。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/guyantools.hello-plugin/0.2.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute",
+    "storage.self",
+    "settings.self",
+    "commands.execute",
+    "workspace.read",
+    "network.fetch"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.hello-plugin-0.2.0.zip",
+  "packageSha256": "e47c5e4d8cbc7d2a54b6da0d02b1ff0abc4139d7feb8b3b1ff06d8dd8b918a5c",
+  "manifestSha256": "83df02d44bba8b43f71bef25842dfc8a4b00635ea595cfd4ce9148f9c838939a",
+  "contentSha256": "496332359462dec83339b7c4bfe9f2c7bedbcc108170aa4384066180eb331219",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "DwqKmB2g0vgbcgVBniWfIFr4TGqGxAAI47ePUXOO3hpw5khbYTgS4i7/pY6shcePvaILJLtsc4nxiFYVnUBDAA==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  }
+}

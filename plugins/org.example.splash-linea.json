@@ -1,0 +1,35 @@
+{
+  "id": "org.example.splash-linea",
+  "name": "映线",
+  "version": "2.0.0",
+  "description": "将本地图片、视频或壁纸转码素材转换成从白描到原色的启动动画，支持选帧与时间轴编辑。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/org.example.splash-linea/2.0.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute",
+    "storage.self"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.splash-linea-2.0.0.zip",
+  "packageSha256": "a028357b1635784626a0ac97fcbdf5780e1e3f33654cf329c7f53663b859d8b5",
+  "manifestSha256": "7d2efbbc1321be52f1c2e15e30ad08b380f94ae100cc17dc2bd6299f50851e03",
+  "contentSha256": "eb679cbef563898d95af86d00073db57805ee1d0fb21b4b472796d14a0e6c8e4",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "ap8ZdUINM+38gJ7Vb9JFxLuj1fsoNMLxHr9tVwRl3jpbJInf/JfLP3zYrJMEUfJJNABLAREwPQK3mis523GICw==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  }
+}

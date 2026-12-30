@@ -1,0 +1,35 @@
+{
+  "id": "org.example.desktop-resources",
+  "name": "桌面资源监视",
+  "version": "0.1.0",
+  "description": "在桌面显示 CPU 和内存使用率的近期变化。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/org.example.desktop-resources/0.1.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute",
+    "system.metrics.read"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.desktop-resources-0.1.0.zip",
+  "packageSha256": "fecdb26b112d57ac9432bab3cd2b1c07c7d46948c94ced965ea605fcb85a70b8",
+  "manifestSha256": "43647f077dd6da80ba2ca637804dce274f511e1212d7b702a111612ff093fefb",
+  "contentSha256": "d6c0b264dfd405166b3d2eac203596e8670fe6dcbc048bfb81115649cf04da3e",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "5FFKZoAot7iZoU3tnuD33LGBvWURC6Zje4f2PF7fct5nFcXDGL2YDsrmuPwVXRMjxU17P1UZnarGzCnd9JaZBA==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  }
+}

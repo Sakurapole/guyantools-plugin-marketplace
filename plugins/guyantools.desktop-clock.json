@@ -1,0 +1,35 @@
+{
+  "id": "guyantools.desktop-clock",
+  "name": "桌面时钟",
+  "version": "0.1.0",
+  "description": "显示本机日期和时间，按分钟更新。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/guyantools.desktop-clock/0.1.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute",
+    "commands.execute"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.desktop-clock-0.1.0.zip",
+  "packageSha256": "764693094b824656edd24dd05394bcd7726707effe34f5d5f5036dd72f083a52",
+  "manifestSha256": "272b1ccbcb02656a5ab8af6d2bde3ed94580ec5b73a7a2c5cfda1adeec2c745f",
+  "contentSha256": "5623d0562a4d9161f1262c07d2b6026fe799d66048a7d78a88b588f4072df2d3",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "EmP/A0Xrf3EUA5tQZyvJMdjtB1OdxmPzAzkvef4yOnmVrljKQnFlM12gXoCVSkkSZl/M7Dw1vkRkRGvKZc7ICQ==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  }
+}

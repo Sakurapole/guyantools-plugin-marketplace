@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.1",
+  "id": "org.example.splash-abyss",
+  "name": "splash-abyss",
+  "displayName": "启动动画 · 深海浮光",
+  "version": "1.0.0",
+  "description": "水母在深海光束中舒展，触须随水流摆动。",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "hostVersionRange": ">=1.2.0",
+  "trustLevel": "sandboxed",
+  "runtime": "worker",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "entry": {
+    "worker": "dist/worker.js"
+  },
+  "permissions": [
+    "ui.contribute"
+  ],
+  "capabilities": [],
+  "contributes": {
+    "splashAnimations": [
+      {
+        "id": "org.example.splash-abyss.main",
+        "title": "深海浮光",
+        "description": "水母在深海光束中舒展，触须随水流摆动。",
+        "entry": "splash/index.html"
+      }
+    ]
+  }
+}

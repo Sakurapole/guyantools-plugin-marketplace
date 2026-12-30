@@ -1,0 +1,38 @@
+{
+  "id": "guyantools.screen-off",
+  "name": "关闭屏幕",
+  "version": "0.1.1",
+  "description": "从首页让 Windows 显示器息屏，点击鼠标唤醒。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/guyantools.screen-off/0.1.1.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute",
+    "commands.execute",
+    "process.execute"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.screen-off-0.1.1.zip",
+  "packageSha256": "7c554502bed66e3771e8bdf2ca4a19c7396c339e0cdafdded5d1b5f9d475d769",
+  "manifestSha256": "e6fa0cdf875fe038b26eb48a0d4cfe133fa1ed10072095c4a274388a84548522",
+  "contentSha256": "20aa260ac89f17162241e92c2567c4c7d6c7f30ed27c8dba31e81ecc6a58b6b3",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "90+zIGg6H81hOtu6YFNH5/Z0T4TBwqtkaO12CuEc+ypiFWBw4rfmYRVjSVBL8y81DDUi+X3DyWg9CS5/XXDmCA==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  },
+  "platforms": [
+    "win32-x64"
+  ]
+}

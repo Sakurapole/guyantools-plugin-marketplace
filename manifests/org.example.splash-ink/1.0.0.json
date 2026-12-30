@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.1",
+  "id": "org.example.splash-ink",
+  "name": "splash-ink",
+  "displayName": "启动动画 · 云水行舟",
+  "version": "1.0.0",
+  "description": "雾从青山间散开，飞鸟和小舟掠过水面。",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "hostVersionRange": ">=1.2.0",
+  "trustLevel": "sandboxed",
+  "runtime": "worker",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "entry": {
+    "worker": "dist/worker.js"
+  },
+  "permissions": [
+    "ui.contribute"
+  ],
+  "capabilities": [],
+  "contributes": {
+    "splashAnimations": [
+      {
+        "id": "org.example.splash-ink.main",
+        "title": "云水行舟",
+        "description": "雾从青山间散开，飞鸟和小舟掠过水面。",
+        "entry": "splash/index.html"
+      }
+    ]
+  }
+}

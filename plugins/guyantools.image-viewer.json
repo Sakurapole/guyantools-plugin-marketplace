@@ -1,0 +1,51 @@
+{
+  "id": "guyantools.image-viewer",
+  "name": "图片查看器",
+  "version": "0.1.0",
+  "description": "打开本地图片，拖动平移、缩放细节或适应窗口。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/guyantools.image-viewer/0.1.0.json",
+  "hostVersionRange": ">=1.1.0",
+  "pluginApiVersion": "1.0.0",
+  "runtime": "native-ui",
+  "trustLevel": "trusted",
+  "nativeUi": {
+    "backend": "wgpu",
+    "protocolVersion": 1,
+    "tokensVersion": "1.0.0",
+    "entry": {
+      "win32": "bin/image-viewer.exe"
+    },
+    "windows": [
+      {
+        "id": "viewer",
+        "role": "tool-window"
+      }
+    ]
+  },
+  "permissions": [
+    "ui.native-window",
+    "system.dialog",
+    "files.read",
+    "commands.execute"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.image-viewer-0.1.0.zip",
+  "packageSha256": "58043dbf40d2348ca3a98803a7bdf0a865e50b3985e8104b1fc8732fd44c944e",
+  "manifestSha256": "0ad5b8e67752a2c78e5928d91ecfa06952de9b06c4c01beaacc4a2662ab72718",
+  "contentSha256": "b0b7e3b7ec6ca24d89aadfa6d0a4bfbcfb93ed1d2eb457d0f4f289172a3fbb31",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "NxivJSU5GdORUJ91YYS0vnt3ZcO1A1pJpH+T+W02zrBVrXuszPtbj3/3ZKRGzleNkGcshqnIIaj22dLfR4bsBA==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  },
+  "platforms": [
+    "win32-x64"
+  ]
+}

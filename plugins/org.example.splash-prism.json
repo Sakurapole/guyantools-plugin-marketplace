@@ -1,0 +1,34 @@
+{
+  "id": "org.example.splash-prism",
+  "name": "启动动画 · 棱镜回声",
+  "version": "1.0.0",
+  "description": "玻璃带随光线转动，折射出冰蓝与淡紫色散。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/org.example.splash-prism/1.0.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.splash-prism-1.0.0.zip",
+  "packageSha256": "8ecb8cd8447a47fcfdec83230dd76e106ca0cdf4c65861683546162948850f92",
+  "manifestSha256": "bdf9bf613cffea6bc97140733130c822260e04783e3115ea8e379933c35e2f9e",
+  "contentSha256": "791722dfc5c3d1cd82b2546f60025c82aa968dc55b512225ed8d5fa6b0c06157",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "3g2nRjjPNrMk+5We2msR70faSto7nQJURD1qWpremYSHw/6YcZ5LJ3MZ86UnC1GfUe8EOaZiEQ+O9HQW5zmVAw==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  }
+}

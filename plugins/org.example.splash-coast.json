@@ -1,0 +1,34 @@
+{
+  "id": "org.example.splash-coast",
+  "name": "启动动画 · 像素晚风",
+  "version": "1.0.0",
+  "description": "落日映着海面，列车驶过海岸高架桥。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/org.example.splash-coast/1.0.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.splash-coast-1.0.0.zip",
+  "packageSha256": "bf888c190613312ee95606d50b704ecd466246b307a208a552efd56670bb1354",
+  "manifestSha256": "c8f018659b20d6014865985dedf8a4348fe6f342cf5c99d17d250dae88120ea2",
+  "contentSha256": "83fd3c22719d1efcdf9175ae333ca30085c9ef1b88a775da27d5500cf5ae6240",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "OrH0BQtp4cQeuOLglqWiBHLTbQzSbFgAHGeAR6vKWIBDChPBaqzjkKreQ7v41j7qzVd0ganGznemsNGh03UECg==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  }
+}

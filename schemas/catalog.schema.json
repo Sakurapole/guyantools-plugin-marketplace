@@ -1,14 +1,27 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
-  "required": ["schemaVersion", "marketplaceId", "name", "plugins"],
+  "required": ["schemaVersion", "marketplaceId", "name", "plugins", "signature"],
   "properties": {
     "schemaVersion": { "const": "1.0" },
     "marketplaceId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$" },
     "name": { "type": "string", "minLength": 1 },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "signature": { "$ref": "#/$defs/signature" },
     "plugins": { "type": "array", "items": { "$ref": "#/$defs/plugin" }, "uniqueItems": true }
   },
   "$defs": {
+    "hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "signature": {
+      "type": "object",
+      "required": ["algorithm", "publicKey", "signature", "signedAt"],
+      "properties": {
+        "algorithm": { "const": "ed25519" },
+        "publicKey": { "type": "string" },
+        "signature": { "type": "string" },
+        "signedAt": { "type": "string", "format": "date-time" }
+      }
+    },
     "plugin": {
       "type": "object",
       "required": ["id", "name", "version", "repository", "ref", "refType", "resolvedCommit", "manifestPath", "trustLevel", "permissions", "capabilities"],
@@ -16,17 +29,53 @@
       "properties": {
         "id": { "type": "string" },
         "name": { "type": "string" },
+        "description": { "type": "string" },
         "version": { "type": "string", "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(-[0-9A-Za-z.-]+)?(\\+[0-9A-Za-z.-]+)?$" },
         "repository": { "type": "string", "pattern": "^https://" },
         "ref": { "type": "string" },
         "refType": { "enum": ["branch", "tag", "commit"] },
         "resolvedCommit": { "type": "string", "pattern": "^[0-9a-fA-F]{40}$" },
         "manifestPath": { "type": "string", "pattern": "^[^./][^\\r\\n]*$" },
-        "trustLevel": { "const": "sandboxed" },
+        "trustLevel": { "enum": ["sandboxed", "trusted"] },
+        "runtime": { "enum": ["worker", "native-ui", "ui", "hybrid"] },
+        "nativeUi": { "type": "object", "required": ["backend", "entry", "protocolVersion", "windows"] },
+        "workerRuntime": { "const": "pooled" },
+        "executionApiVersion": { "const": 1 },
+        "pluginApiVersion": { "type": "string" },
+        "uiApiVersion": { "type": "string" },
+        "publisher": { "type": "string" },
+        "publishedAt": { "type": "string", "format": "date-time" },
+        "platforms": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^[a-z0-9]+-[a-z0-9]+$" } },
+        "packageUrl": { "type": "string", "pattern": "^https://github\\.com/[^/]+/[^/]+/releases/download/[^/]+/[^/]+\\.zip$" },
+        "packageSha256": { "$ref": "#/$defs/hash" },
+        "manifestSha256": { "$ref": "#/$defs/hash" },
+        "contentSha256": { "$ref": "#/$defs/hash" },
+        "signature": { "$ref": "#/$defs/signature" },
+        "releases": { "type": "array", "maxItems": 100, "items": { "$ref": "#/$defs/plugin" } },
+        "channel": { "enum": ["stable", "beta", "nightly"] },
+        "screenshots": { "type": "array", "items": { "type": "string" } },
+        "changelog": { "type": "string" },
         "hostVersionRange": { "type": "string", "minLength": 1 },
         "permissions": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
         "capabilities": { "type": "array", "items": { "$ref": "#/$defs/capability" }, "uniqueItems": true }
-      }
+      },
+      "allOf": [
+        {
+          "if": { "required": ["packageUrl"] },
+          "then": {
+            "required": ["packageSha256", "manifestSha256", "signature", "pluginApiVersion", "hostVersionRange", "runtime"],
+            "properties": { "refType": { "const": "tag" }, "runtime": { "enum": ["worker", "native-ui"] } }
+          }
+        },
+        {
+          "if": { "required": ["runtime"], "properties": { "runtime": { "const": "native-ui" } } },
+          "then": {
+            "required": ["nativeUi", "packageUrl"],
+            "properties": { "trustLevel": { "const": "trusted" }, "permissions": { "contains": { "const": "ui.native-window" } } }
+          },
+          "else": { "properties": { "trustLevel": { "const": "sandboxed" }, "nativeUi": false } }
+        }
+      ]
     },
     "capability": {
       "type": "object",
@@ -34,7 +83,7 @@
       "additionalProperties": false,
       "properties": {
         "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$" },
-        "kind": { "enum": ["media-source", "metadata-provider", "transformer", "importer"] },
+        "kind": { "type": "string", "pattern": "^(media-source|metadata-provider|transformer|importer|service|[a-z0-9.-]+\\.[a-z0-9.-]+)$" },
         "operations": { "type": "array", "minItems": 1, "items": { "type": "string" }, "uniqueItems": true },
         "match": { "type": "object", "additionalProperties": false, "properties": {
           "hosts": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },

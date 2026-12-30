@@ -1,0 +1,34 @@
+{
+  "id": "org.example.splash-abyss",
+  "name": "启动动画 · 深海浮光",
+  "version": "1.0.0",
+  "description": "水母在深海光束中舒展，触须随水流摆动。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-becd465721fb9a56",
+  "refType": "tag",
+  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+  "manifestPath": "manifests/org.example.splash-abyss/1.0.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2026-12-30T05:20:48.269Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/org.example.splash-abyss-1.0.0.zip",
+  "packageSha256": "6e3885781e5c4f782cd8aa008be2f34bafa9127cb2b9f86d998063c4616198cd",
+  "manifestSha256": "33a0f6498391c20c47737169aec4c8aa9c2c79089b1fefca1c2cd86c714272ce",
+  "contentSha256": "6c04240e7949b8f64c9dcf153f4a2e5f34fe814f259177c4738fce54cc7dbb04",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "m1Uj5KahByffi5sCTBdOi3ZXjt0uoh4BAsl7gF5u0a5uyA63KIfT6ZyJKv2haqLsDQrEP/5S1hawYv4Kwu9mAQ==",
+    "signedAt": "2026-12-30T05:20:48.264Z"
+  }
+}
