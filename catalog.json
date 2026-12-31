@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "marketplaceId": "sakurapole",
   "name": "Sakurapole GuYanTools Marketplace",
-  "generatedAt": "2026-12-30T05:20:48.269Z",
+  "generatedAt": "2026-12-31T10:39:50.249Z",
   "plugins": [
     {
       "id": "guyantools.feed-aggregator",
@@ -846,13 +846,13 @@
     {
       "id": "guyantools.lyric-island",
       "name": "灵动词岛",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "跟随 Windows 正在播放的音乐，自动匹配同步歌词。在屏幕顶部或自由拖动的小岛上显示，支持逐词高亮和设备延迟补偿。",
       "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
-      "ref": "plugins-becd465721fb9a56",
+      "ref": "plugins-0f39a84df9a1f8ab",
       "refType": "tag",
-      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
-      "manifestPath": "manifests/guyantools.lyric-island/0.1.0.json",
+      "resolvedCommit": "16cde8a496381c693f5109a815d263e4024ddb60",
+      "manifestPath": "manifests/guyantools.lyric-island/0.1.1.json",
       "hostVersionRange": ">=1.1.0",
       "pluginApiVersion": "1.0.0",
       "runtime": "native-ui",
@@ -900,19 +900,93 @@
       ],
       "capabilities": [],
       "publisher": "Sakurapole",
-      "publishedAt": "2026-12-30T05:20:48.269Z",
-      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.lyric-island-0.1.0.zip",
-      "packageSha256": "3e273140cff79e1fa68452e5b21de32325beb4a5ccdfa2e07c89ac81cd789b60",
-      "manifestSha256": "695c15594ee80a20d8534f3d00d63184ac47a56e011a1b6742c8680f263d00e0",
-      "contentSha256": "d067c803a81aac9465f10a9fa788d841238f005155472a27a6e8af213ae7a3f9",
+      "publishedAt": "2026-12-31T10:39:50.249Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-0f39a84df9a1f8ab/guyantools.lyric-island-0.1.1.zip",
+      "packageSha256": "c21c8913037d5e5f664bbe2f68551d3b9ed31a2e5c95e619a2624bd5d6532cbb",
+      "manifestSha256": "7ed131c9481d6d2a7ddbd2302ee16c105e24ecb4ba02f35a3f3c73db81a1efb1",
+      "contentSha256": "f7b98988c6f31c1d4879d92cd973f79980884676a5992c827194f103e1710375",
       "signature": {
         "algorithm": "ed25519",
         "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
-        "signature": "tl7sm3ukUWovO1kHdKRAW2NN80e4GxY1LEd7NWBWyeFZgWcfA9DkteUMNSH62xEFS2a1yXb0ljwY5f1RNUnxDg==",
-        "signedAt": "2026-12-30T05:20:48.264Z"
+        "signature": "Qpzik9YApaJLrLstvYNC4SAxNMNK2rkhAIKHwFNZpBe0QwZ9BlCPGu4mt1D961pYxTkwNyxtdQsj6UacAnUIBg==",
+        "signedAt": "2026-12-31T10:39:50.248Z"
       },
       "platforms": [
-        "win32-x64"
+        "win32-arm64"
+      ],
+      "releases": [
+        {
+          "id": "guyantools.lyric-island",
+          "name": "灵动词岛",
+          "version": "0.1.0",
+          "description": "跟随 Windows 正在播放的音乐，自动匹配同步歌词。在屏幕顶部或自由拖动的小岛上显示，支持逐词高亮和设备延迟补偿。",
+          "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+          "ref": "plugins-becd465721fb9a56",
+          "refType": "tag",
+          "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+          "manifestPath": "manifests/guyantools.lyric-island/0.1.0.json",
+          "hostVersionRange": ">=1.1.0",
+          "pluginApiVersion": "1.0.0",
+          "runtime": "native-ui",
+          "trustLevel": "trusted",
+          "nativeUi": {
+            "backend": "slint",
+            "protocolVersion": 1,
+            "tokensVersion": "1.0.0",
+            "entry": {
+              "win32": "bin/lyric-island.exe"
+            },
+            "publicHttpsEndpoints": [
+              "https://music.163.com/api/search/get",
+              "https://music.163.com/api/song/lyric",
+              "https://c.y.qq.com/soso/fcgi-bin/client_search_cp",
+              "https://c.y.qq.com/lyric/fcgi-bin/fcg_query_lyric_new.fcg",
+              "https://lrclib.net/api/search"
+            ],
+            "windows": [
+              {
+                "id": "settings",
+                "role": "tool-window"
+              },
+              {
+                "id": "island",
+                "role": "desktop-widget",
+                "alwaysOnTop": true,
+                "frameless": true,
+                "transparent": true
+              }
+            ]
+          },
+          "permissions": [
+            "ui.native-window",
+            "ui.contribute",
+            "ui.tray",
+            "commands.execute",
+            "media.preview",
+            "observability.logs",
+            "network.fetch",
+            "storage.self",
+            "system.shortcuts",
+            "system.dialog",
+            "files.read"
+          ],
+          "capabilities": [],
+          "publisher": "Sakurapole",
+          "publishedAt": "2026-12-30T05:20:48.269Z",
+          "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.lyric-island-0.1.0.zip",
+          "packageSha256": "3e273140cff79e1fa68452e5b21de32325beb4a5ccdfa2e07c89ac81cd789b60",
+          "manifestSha256": "695c15594ee80a20d8534f3d00d63184ac47a56e011a1b6742c8680f263d00e0",
+          "contentSha256": "d067c803a81aac9465f10a9fa788d841238f005155472a27a6e8af213ae7a3f9",
+          "signature": {
+            "algorithm": "ed25519",
+            "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+            "signature": "tl7sm3ukUWovO1kHdKRAW2NN80e4GxY1LEd7NWBWyeFZgWcfA9DkteUMNSH62xEFS2a1yXb0ljwY5f1RNUnxDg==",
+            "signedAt": "2026-12-30T05:20:48.264Z"
+          },
+          "platforms": [
+            "win32-x64"
+          ]
+        }
       ]
     },
     {
@@ -1072,7 +1146,7 @@
   "signature": {
     "algorithm": "ed25519",
     "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
-    "signature": "1Nv2Lf23Lq75XSt/9YNBsSVtf1cjIu99gJBosExgyKCJ4g7F/zQIOezYIJ/g6erf+lQnm331AuMX6PWyPfWyCA==",
-    "signedAt": "2026-12-30T05:20:48.479Z"
+    "signature": "itSVcY54ll2RdlsTVGQ4UljJALHEuImA+JuZWi3enIOQHK19YQlFeD/TvZhGP8tAVVvgEjZSwL4f//pJnuopDw==",
+    "signedAt": "2026-12-31T10:39:50.419Z"
   }
 }
