@@ -1,13 +1,13 @@
 {
   "id": "guyantools.music-source-netease",
   "name": "网易云音乐音源",
-  "version": "0.1.0",
-  "description": "为 GuYanTools 内置音乐功能提供网易云搜索、播放地址和歌词。",
+  "version": "0.4.0",
+  "description": "提供网易云音乐搜索、播放、歌词、评论互动、音乐云盘、心动模式、日推、听歌足迹和最近播放。",
   "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
-  "ref": "plugins-becd465721fb9a56",
+  "ref": "plugins-3ac5f4a610915cc9",
   "refType": "tag",
-  "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
-  "manifestPath": "manifests/guyantools.music-source-netease/0.1.0.json",
+  "resolvedCommit": "d0e4370e4017a11b035772cf9076f4f10657157f",
+  "manifestPath": "manifests/guyantools.music-source-netease/0.4.0.json",
   "hostVersionRange": ">=1.2.0",
   "pluginApiVersion": "1.0.0",
   "runtime": "worker",
@@ -23,15 +23,54 @@
   ],
   "capabilities": [],
   "publisher": "Sakurapole",
-  "publishedAt": "2026-12-30T05:20:48.269Z",
-  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.music-source-netease-0.1.0.zip",
-  "packageSha256": "af5dd02c340d18e796a2df219e35824ba6022069189ea68b82ff02d604e69e33",
-  "manifestSha256": "4b6615a5b069a195b65a1a9c0b6df6b814e259010e0763181c8a27041250ddf7",
-  "contentSha256": "a89c86dd1263b79ba7eaa98d9b37012d5256b050954fd831b55d376f613ee669",
+  "publishedAt": "2027-01-01T10:54:16.362Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-3ac5f4a610915cc9/guyantools.music-source-netease-0.4.0.zip",
+  "packageSha256": "040b768bc4fee7504027f8fd587c715ceb87971277af8877df70945ec58eb459",
+  "manifestSha256": "6d980897e3301b435613eb95650a72192b4e9ddf421ab2d8322056146816e8ea",
+  "contentSha256": "84f6ff02372535fe549237487f367c4ef1f9032327831d876693233b0f3ef34c",
   "signature": {
     "algorithm": "ed25519",
     "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
-    "signature": "O3Xrgy2hoAMfl4HuBi8BefVqSda31VcdMfqOVMpT375bYHWS+6jqSRnvKnu0+ChLsMFuygRM5WxehGoqngV4Dg==",
-    "signedAt": "2026-12-30T05:20:48.264Z"
-  }
+    "signature": "1B0ExzILitXMBQsjCubXDiqhxYigoU2OIO5572J5K+abGamUQrSJqNqPwhMB2T90U0RYXoLsEbBdn1qT0RcSBw==",
+    "signedAt": "2027-01-01T10:54:16.362Z"
+  },
+  "releases": [
+    {
+      "id": "guyantools.music-source-netease",
+      "name": "网易云音乐音源",
+      "version": "0.1.0",
+      "description": "为 GuYanTools 内置音乐功能提供网易云搜索、播放地址和歌词。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-becd465721fb9a56",
+      "refType": "tag",
+      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+      "manifestPath": "manifests/guyantools.music-source-netease/0.1.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "network.fetch",
+        "settings.self",
+        "secrets.self",
+        "background.resident",
+        "process.execute"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2026-12-30T05:20:48.269Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.music-source-netease-0.1.0.zip",
+      "packageSha256": "af5dd02c340d18e796a2df219e35824ba6022069189ea68b82ff02d604e69e33",
+      "manifestSha256": "4b6615a5b069a195b65a1a9c0b6df6b814e259010e0763181c8a27041250ddf7",
+      "contentSha256": "a89c86dd1263b79ba7eaa98d9b37012d5256b050954fd831b55d376f613ee669",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "O3Xrgy2hoAMfl4HuBi8BefVqSda31VcdMfqOVMpT375bYHWS+6jqSRnvKnu0+ChLsMFuygRM5WxehGoqngV4Dg==",
+        "signedAt": "2026-12-30T05:20:48.264Z"
+      }
+    }
+  ]
 }

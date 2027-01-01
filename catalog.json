@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "marketplaceId": "sakurapole",
   "name": "Sakurapole GuYanTools Marketplace",
-  "generatedAt": "2026-12-31T10:39:50.249Z",
+  "generatedAt": "2027-01-01T10:54:16.362Z",
   "plugins": [
     {
       "id": "guyantools.feed-aggregator",
@@ -389,13 +389,13 @@
     {
       "id": "guyantools.music-source-netease",
       "name": "网易云音乐音源",
-      "version": "0.1.0",
-      "description": "为 GuYanTools 内置音乐功能提供网易云搜索、播放地址和歌词。",
+      "version": "0.4.0",
+      "description": "提供网易云音乐搜索、播放、歌词、评论互动、音乐云盘、心动模式、日推、听歌足迹和最近播放。",
       "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
-      "ref": "plugins-becd465721fb9a56",
+      "ref": "plugins-3ac5f4a610915cc9",
       "refType": "tag",
-      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
-      "manifestPath": "manifests/guyantools.music-source-netease/0.1.0.json",
+      "resolvedCommit": "d0e4370e4017a11b035772cf9076f4f10657157f",
+      "manifestPath": "manifests/guyantools.music-source-netease/0.4.0.json",
       "hostVersionRange": ">=1.2.0",
       "pluginApiVersion": "1.0.0",
       "runtime": "worker",
@@ -411,28 +411,67 @@
       ],
       "capabilities": [],
       "publisher": "Sakurapole",
-      "publishedAt": "2026-12-30T05:20:48.269Z",
-      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.music-source-netease-0.1.0.zip",
-      "packageSha256": "af5dd02c340d18e796a2df219e35824ba6022069189ea68b82ff02d604e69e33",
-      "manifestSha256": "4b6615a5b069a195b65a1a9c0b6df6b814e259010e0763181c8a27041250ddf7",
-      "contentSha256": "a89c86dd1263b79ba7eaa98d9b37012d5256b050954fd831b55d376f613ee669",
+      "publishedAt": "2027-01-01T10:54:16.362Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-3ac5f4a610915cc9/guyantools.music-source-netease-0.4.0.zip",
+      "packageSha256": "040b768bc4fee7504027f8fd587c715ceb87971277af8877df70945ec58eb459",
+      "manifestSha256": "6d980897e3301b435613eb95650a72192b4e9ddf421ab2d8322056146816e8ea",
+      "contentSha256": "84f6ff02372535fe549237487f367c4ef1f9032327831d876693233b0f3ef34c",
       "signature": {
         "algorithm": "ed25519",
         "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
-        "signature": "O3Xrgy2hoAMfl4HuBi8BefVqSda31VcdMfqOVMpT375bYHWS+6jqSRnvKnu0+ChLsMFuygRM5WxehGoqngV4Dg==",
-        "signedAt": "2026-12-30T05:20:48.264Z"
-      }
+        "signature": "1B0ExzILitXMBQsjCubXDiqhxYigoU2OIO5572J5K+abGamUQrSJqNqPwhMB2T90U0RYXoLsEbBdn1qT0RcSBw==",
+        "signedAt": "2027-01-01T10:54:16.362Z"
+      },
+      "releases": [
+        {
+          "id": "guyantools.music-source-netease",
+          "name": "网易云音乐音源",
+          "version": "0.1.0",
+          "description": "为 GuYanTools 内置音乐功能提供网易云搜索、播放地址和歌词。",
+          "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+          "ref": "plugins-becd465721fb9a56",
+          "refType": "tag",
+          "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+          "manifestPath": "manifests/guyantools.music-source-netease/0.1.0.json",
+          "hostVersionRange": ">=1.2.0",
+          "pluginApiVersion": "1.0.0",
+          "runtime": "worker",
+          "trustLevel": "sandboxed",
+          "workerRuntime": "pooled",
+          "executionApiVersion": 1,
+          "permissions": [
+            "network.fetch",
+            "settings.self",
+            "secrets.self",
+            "background.resident",
+            "process.execute"
+          ],
+          "capabilities": [],
+          "publisher": "Sakurapole",
+          "publishedAt": "2026-12-30T05:20:48.269Z",
+          "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.music-source-netease-0.1.0.zip",
+          "packageSha256": "af5dd02c340d18e796a2df219e35824ba6022069189ea68b82ff02d604e69e33",
+          "manifestSha256": "4b6615a5b069a195b65a1a9c0b6df6b814e259010e0763181c8a27041250ddf7",
+          "contentSha256": "a89c86dd1263b79ba7eaa98d9b37012d5256b050954fd831b55d376f613ee669",
+          "signature": {
+            "algorithm": "ed25519",
+            "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+            "signature": "O3Xrgy2hoAMfl4HuBi8BefVqSda31VcdMfqOVMpT375bYHWS+6jqSRnvKnu0+ChLsMFuygRM5WxehGoqngV4Dg==",
+            "signedAt": "2026-12-30T05:20:48.264Z"
+          }
+        }
+      ]
     },
     {
       "id": "guyantools.music-source-qq",
       "name": "QQ音乐音源",
-      "version": "0.1.0",
-      "description": "为 GuYanTools 音乐页提供 QQ 音乐搜索、扫码登录、歌单、播放地址和同步歌词。",
+      "version": "0.4.0",
+      "description": "提供 QQ 音乐搜索、播放、歌词、歌曲评论、音乐云盘、喜欢歌曲智能续播、日推、听歌足迹和最近播放。",
       "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
-      "ref": "plugins-becd465721fb9a56",
+      "ref": "plugins-3ac5f4a610915cc9",
       "refType": "tag",
-      "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
-      "manifestPath": "manifests/guyantools.music-source-qq/0.1.0.json",
+      "resolvedCommit": "d0e4370e4017a11b035772cf9076f4f10657157f",
+      "manifestPath": "manifests/guyantools.music-source-qq/0.4.0.json",
       "hostVersionRange": ">=1.2.0",
       "pluginApiVersion": "1.0.0",
       "runtime": "worker",
@@ -447,17 +486,55 @@
       ],
       "capabilities": [],
       "publisher": "Sakurapole",
-      "publishedAt": "2026-12-30T05:20:48.269Z",
-      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.music-source-qq-0.1.0.zip",
-      "packageSha256": "fa0fe2ef970720b8fce9a43e088209ca82925c472cd04a9b49e1f5abdca47514",
-      "manifestSha256": "4e269cdf9226ba5c13b420a1f656a10d36043613da68a40b9698a536755810e2",
-      "contentSha256": "58b503911d0de375507d06b8dbd5eed9ac81043f1c065ca0fe3ef95260b5422f",
+      "publishedAt": "2027-01-01T10:54:16.362Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-3ac5f4a610915cc9/guyantools.music-source-qq-0.4.0.zip",
+      "packageSha256": "a67097b542bd9f80bae1477d05b909ad06fa1617003d71742b5737bbd08c15eb",
+      "manifestSha256": "08a7ea509743e8402a6dfe7d505a83150fdd277a3d908789fd2e25cf46fb7218",
+      "contentSha256": "dc131850b69b7691124af441ce998df2fa7f713dd6b2d5448db5f1c1bef0e94b",
       "signature": {
         "algorithm": "ed25519",
         "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
-        "signature": "SznAnIKlIqeNKAmUcVxVNZi2h0d6lJ0QMoPFZvehjiXdXmznO2Cz69H6EvisX41GgIQTAHrUYIQMWdQ7QLT9Cg==",
-        "signedAt": "2026-12-30T05:20:48.264Z"
-      }
+        "signature": "8zyWoyB2ok1M0mrF099ctewqtSNF9PITzKAFvXwOub8cjiN3NH2WcvGNfT6fGt7ogxKOrThl5eTWycBzSgPJBQ==",
+        "signedAt": "2027-01-01T10:54:16.362Z"
+      },
+      "releases": [
+        {
+          "id": "guyantools.music-source-qq",
+          "name": "QQ音乐音源",
+          "version": "0.1.0",
+          "description": "为 GuYanTools 音乐页提供 QQ 音乐搜索、扫码登录、歌单、播放地址和同步歌词。",
+          "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+          "ref": "plugins-becd465721fb9a56",
+          "refType": "tag",
+          "resolvedCommit": "66a537df9de3d2247dd8418fc107fd39953c3681",
+          "manifestPath": "manifests/guyantools.music-source-qq/0.1.0.json",
+          "hostVersionRange": ">=1.2.0",
+          "pluginApiVersion": "1.0.0",
+          "runtime": "worker",
+          "trustLevel": "sandboxed",
+          "workerRuntime": "pooled",
+          "executionApiVersion": 1,
+          "permissions": [
+            "network.fetch",
+            "secrets.self",
+            "background.resident",
+            "process.execute"
+          ],
+          "capabilities": [],
+          "publisher": "Sakurapole",
+          "publishedAt": "2026-12-30T05:20:48.269Z",
+          "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-becd465721fb9a56/guyantools.music-source-qq-0.1.0.zip",
+          "packageSha256": "fa0fe2ef970720b8fce9a43e088209ca82925c472cd04a9b49e1f5abdca47514",
+          "manifestSha256": "4e269cdf9226ba5c13b420a1f656a10d36043613da68a40b9698a536755810e2",
+          "contentSha256": "58b503911d0de375507d06b8dbd5eed9ac81043f1c065ca0fe3ef95260b5422f",
+          "signature": {
+            "algorithm": "ed25519",
+            "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+            "signature": "SznAnIKlIqeNKAmUcVxVNZi2h0d6lJ0QMoPFZvehjiXdXmznO2Cz69H6EvisX41GgIQTAHrUYIQMWdQ7QLT9Cg==",
+            "signedAt": "2026-12-30T05:20:48.264Z"
+          }
+        }
+      ]
     },
     {
       "id": "guyantools.screen-off",
@@ -1096,6 +1173,131 @@
       ]
     },
     {
+      "id": "guyantools.autohotkey",
+      "name": "AutoHotkey 时钟",
+      "version": "0.1.0",
+      "description": "手动启停 AutoHotkey v2 热键，在鼠标旁短暂显示当前时间。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-3ac5f4a610915cc9",
+      "refType": "tag",
+      "resolvedCommit": "d0e4370e4017a11b035772cf9076f4f10657157f",
+      "manifestPath": "manifests/guyantools.autohotkey/0.1.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute",
+        "autohotkey.execute",
+        "system.dialog"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2027-01-01T10:54:16.362Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-3ac5f4a610915cc9/guyantools.autohotkey-0.1.0.zip",
+      "packageSha256": "59b1550ba82bfa258c0d5018e6b5357a408811f5fe63ec641c9f7aee0bcc0211",
+      "manifestSha256": "2dc0c1a43fd7c2ef389af942fa4ac0d5b83c574309a4976055759a18f3e60345",
+      "contentSha256": "f3e96c14cd82e3850a9f3a13d34a8b60d6d96c1887d1777f99d1b3aeb8471fca",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "aBrcTUZzakNU7CAMVFenI++A1GZknC8NjQfGfQhdXu9JhtpeQrUXtBo3axcjQeQryLNyZOYgs/pCO2fjzJitCw==",
+        "signedAt": "2027-01-01T10:54:16.362Z"
+      },
+      "platforms": [
+        "win32-x64",
+        "win32-arm64"
+      ]
+    },
+    {
+      "id": "guyantools.bluetooth-audio-receiver",
+      "name": "蓝牙音频接收器",
+      "version": "0.1.0",
+      "description": "在 Windows 电脑上播放已配对手机或平板的蓝牙媒体声音。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-3ac5f4a610915cc9",
+      "refType": "tag",
+      "resolvedCommit": "d0e4370e4017a11b035772cf9076f4f10657157f",
+      "manifestPath": "manifests/guyantools.bluetooth-audio-receiver/0.1.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute",
+        "navigation.open",
+        "commands.execute",
+        "native.execute"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2027-01-01T10:54:16.362Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-3ac5f4a610915cc9/guyantools.bluetooth-audio-receiver-0.1.0.zip",
+      "packageSha256": "438b5772957753c8ca5f43c1630b0ea091f08a52ebda5d4fdd402ce557febf36",
+      "manifestSha256": "6ced3f5bfca3c8dd2eb0ec0a2aded297d3195bfa38154f90d8a398e9632abcb9",
+      "contentSha256": "8af0dc47cbdb8b44ef31615df8e35595312aba72c63600774074e0aa8c6bcaca",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "8ZoyQ3fE9x7jm+Gb4FNzJoI//+3+EE/ezE1vxqRQKdb3UDH4kG4Eh2/OaD2KDpuiKRhIjJbeaQItaQsMuVgsCQ==",
+        "signedAt": "2027-01-01T10:54:16.362Z"
+      },
+      "platforms": [
+        "win32-x64",
+        "win32-arm64"
+      ]
+    },
+    {
+      "id": "guyantools.link-downloader",
+      "name": "链接解析下载器",
+      "version": "0.1.0",
+      "description": "批量解析分享链接，选择画质和格式，下载视频、图集、小说、网盘、BT 和 Telegram 资源。",
+      "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+      "ref": "plugins-3ac5f4a610915cc9",
+      "refType": "tag",
+      "resolvedCommit": "d0e4370e4017a11b035772cf9076f4f10657157f",
+      "manifestPath": "manifests/guyantools.link-downloader/0.1.0.json",
+      "hostVersionRange": ">=1.2.0",
+      "pluginApiVersion": "1.0.0",
+      "uiApiVersion": "1.0.0",
+      "runtime": "worker",
+      "trustLevel": "sandboxed",
+      "workerRuntime": "pooled",
+      "executionApiVersion": 1,
+      "permissions": [
+        "ui.contribute",
+        "commands.execute",
+        "navigation.open",
+        "browser.link.read",
+        "system.dialog",
+        "files.write",
+        "native.execute",
+        "network.unrestricted"
+      ],
+      "capabilities": [],
+      "publisher": "Sakurapole",
+      "publishedAt": "2027-01-01T10:54:16.362Z",
+      "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-3ac5f4a610915cc9/guyantools.link-downloader-0.1.0.zip",
+      "packageSha256": "a064d4680920f834b915e6e670a1163939f14ba6411262b1862f12ceaf3390e1",
+      "manifestSha256": "7140c32d122743b9cd4657b09bc4d475f137169a2c7bb05514676ed4fc1a4a25",
+      "contentSha256": "30350736ff5c9d8d9dbc948976e3eb0907513ab5b06a4b521fc329495dee699c",
+      "signature": {
+        "algorithm": "ed25519",
+        "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+        "signature": "hWQc6XNQjwqYx2/APG1K+dyXeJFdYpl/KJkCzVOigK7Vyx5/bPuzjDPzTsiTePeOQzrjJBFi5Qj7hpebcN4lCA==",
+        "signedAt": "2027-01-01T10:54:16.362Z"
+      },
+      "platforms": [
+        "win32-x64"
+      ]
+    },
+    {
       "id": "guyantools.bilibili-media",
       "name": "Bilibili Media",
       "version": "0.2.7",
@@ -1146,7 +1348,7 @@
   "signature": {
     "algorithm": "ed25519",
     "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
-    "signature": "itSVcY54ll2RdlsTVGQ4UljJALHEuImA+JuZWi3enIOQHK19YQlFeD/TvZhGP8tAVVvgEjZSwL4f//pJnuopDw==",
-    "signedAt": "2026-12-31T10:39:50.419Z"
+    "signature": "c2Dbl/ywH/FA3R0xBhToq3T5fWs6oSNFaz2WXib64jUJtrrKFLUcZULAn/SNdvtqIFZLoFZ0fnO0UZtod+etCA==",
+    "signedAt": "2027-01-01T10:54:16.515Z"
   }
 }

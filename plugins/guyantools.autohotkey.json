@@ -1,0 +1,40 @@
+{
+  "id": "guyantools.autohotkey",
+  "name": "AutoHotkey 时钟",
+  "version": "0.1.0",
+  "description": "手动启停 AutoHotkey v2 热键，在鼠标旁短暂显示当前时间。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-3ac5f4a610915cc9",
+  "refType": "tag",
+  "resolvedCommit": "d0e4370e4017a11b035772cf9076f4f10657157f",
+  "manifestPath": "manifests/guyantools.autohotkey/0.1.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute",
+    "autohotkey.execute",
+    "system.dialog"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2027-01-01T10:54:16.362Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-3ac5f4a610915cc9/guyantools.autohotkey-0.1.0.zip",
+  "packageSha256": "59b1550ba82bfa258c0d5018e6b5357a408811f5fe63ec641c9f7aee0bcc0211",
+  "manifestSha256": "2dc0c1a43fd7c2ef389af942fa4ac0d5b83c574309a4976055759a18f3e60345",
+  "contentSha256": "f3e96c14cd82e3850a9f3a13d34a8b60d6d96c1887d1777f99d1b3aeb8471fca",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "aBrcTUZzakNU7CAMVFenI++A1GZknC8NjQfGfQhdXu9JhtpeQrUXtBo3axcjQeQryLNyZOYgs/pCO2fjzJitCw==",
+    "signedAt": "2027-01-01T10:54:16.362Z"
+  },
+  "platforms": [
+    "win32-x64",
+    "win32-arm64"
+  ]
+}

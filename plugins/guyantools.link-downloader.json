@@ -1,0 +1,44 @@
+{
+  "id": "guyantools.link-downloader",
+  "name": "链接解析下载器",
+  "version": "0.1.0",
+  "description": "批量解析分享链接，选择画质和格式，下载视频、图集、小说、网盘、BT 和 Telegram 资源。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-3ac5f4a610915cc9",
+  "refType": "tag",
+  "resolvedCommit": "d0e4370e4017a11b035772cf9076f4f10657157f",
+  "manifestPath": "manifests/guyantools.link-downloader/0.1.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute",
+    "commands.execute",
+    "navigation.open",
+    "browser.link.read",
+    "system.dialog",
+    "files.write",
+    "native.execute",
+    "network.unrestricted"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2027-01-01T10:54:16.362Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-3ac5f4a610915cc9/guyantools.link-downloader-0.1.0.zip",
+  "packageSha256": "a064d4680920f834b915e6e670a1163939f14ba6411262b1862f12ceaf3390e1",
+  "manifestSha256": "7140c32d122743b9cd4657b09bc4d475f137169a2c7bb05514676ed4fc1a4a25",
+  "contentSha256": "30350736ff5c9d8d9dbc948976e3eb0907513ab5b06a4b521fc329495dee699c",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "hWQc6XNQjwqYx2/APG1K+dyXeJFdYpl/KJkCzVOigK7Vyx5/bPuzjDPzTsiTePeOQzrjJBFi5Qj7hpebcN4lCA==",
+    "signedAt": "2027-01-01T10:54:16.362Z"
+  },
+  "platforms": [
+    "win32-x64"
+  ]
+}

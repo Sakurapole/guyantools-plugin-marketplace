@@ -1,0 +1,41 @@
+{
+  "id": "guyantools.bluetooth-audio-receiver",
+  "name": "蓝牙音频接收器",
+  "version": "0.1.0",
+  "description": "在 Windows 电脑上播放已配对手机或平板的蓝牙媒体声音。",
+  "repository": "https://github.com/Sakurapole/guyantools-plugin-marketplace",
+  "ref": "plugins-3ac5f4a610915cc9",
+  "refType": "tag",
+  "resolvedCommit": "d0e4370e4017a11b035772cf9076f4f10657157f",
+  "manifestPath": "manifests/guyantools.bluetooth-audio-receiver/0.1.0.json",
+  "hostVersionRange": ">=1.2.0",
+  "pluginApiVersion": "1.0.0",
+  "uiApiVersion": "1.0.0",
+  "runtime": "worker",
+  "trustLevel": "sandboxed",
+  "workerRuntime": "pooled",
+  "executionApiVersion": 1,
+  "permissions": [
+    "ui.contribute",
+    "navigation.open",
+    "commands.execute",
+    "native.execute"
+  ],
+  "capabilities": [],
+  "publisher": "Sakurapole",
+  "publishedAt": "2027-01-01T10:54:16.362Z",
+  "packageUrl": "https://github.com/Sakurapole/guyantools-plugin-marketplace/releases/download/plugins-3ac5f4a610915cc9/guyantools.bluetooth-audio-receiver-0.1.0.zip",
+  "packageSha256": "438b5772957753c8ca5f43c1630b0ea091f08a52ebda5d4fdd402ce557febf36",
+  "manifestSha256": "6ced3f5bfca3c8dd2eb0ec0a2aded297d3195bfa38154f90d8a398e9632abcb9",
+  "contentSha256": "8af0dc47cbdb8b44ef31615df8e35595312aba72c63600774074e0aa8c6bcaca",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAisH5AWoB3f+PXnXjH73+JQ0yy4E2RylTmpbMyKwEfgU=\n-----END PUBLIC KEY-----\n",
+    "signature": "8ZoyQ3fE9x7jm+Gb4FNzJoI//+3+EE/ezE1vxqRQKdb3UDH4kG4Eh2/OaD2KDpuiKRhIjJbeaQItaQsMuVgsCQ==",
+    "signedAt": "2027-01-01T10:54:16.362Z"
+  },
+  "platforms": [
+    "win32-x64",
+    "win32-arm64"
+  ]
+}
